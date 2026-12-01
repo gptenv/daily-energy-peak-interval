@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "minutes": {
+      "type": "integer",
+      "exclusiveMinimum": 0,
+      "maximum": 1440
+    },
+    "intervals": {
+      "minItems": 1,
+      "maxItems": 300,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "start": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1000000000
+          },
+          "watt_hours": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 10000000000
+          }
+        },
+        "required": [
+          "start",
+          "watt_hours"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "minutes",
+    "intervals"
+  ],
+  "additionalProperties": false
+}

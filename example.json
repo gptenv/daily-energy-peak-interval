@@ -1,0 +1,23 @@
+{
+  "request": {
+    "minutes": 15,
+    "intervals": [
+      {
+        "start": 0,
+        "watt_hours": 600
+      },
+      {
+        "start": 15,
+        "watt_hours": 900
+      }
+    ]
+  },
+  "result": {
+    "total_watt_hours": 1500,
+    "maximum_average_watts": 3600,
+    "peak_starts": [
+      15
+    ],
+    "missing_intervals": 0
+  }
+}
